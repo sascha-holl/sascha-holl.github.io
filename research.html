@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research · Sascha Holl</title>
+  <meta name="description" content="Explore light transport, anisotropic diffusion and Markov processes with interactive rendering comparisons.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <script>try{const t=localStorage.getItem('sh-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch{}</script>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="wrap mast">
+    <a class="brand" href="index.html">Sascha <em>Holl</em><span>Postdoctoral Researcher <b>·</b> NVIDIA</span></a>
+    <nav aria-label="Primary"><a href="index.html">Home</a>
+      <a href="publications.html">Publications</a>
+      <a href="research.html" aria-current="page">Research</a>
+      <a href="about.html">About</a></nav>
+    <button class="theme" type="button" aria-label="Toggle color theme"><span class="moon"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.3A9 9 0 0 1 9.7 3.5a8.8 8.8 0 1 0 10.8 10.8Z"/></svg></span><span class="sun"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></span></button>
+  </div></header>
+  <main class="wrap" id="main">
+    <div class="pagetop"><h1>Research</h1></div>
+  <section class="study" id="light-transport">
+    <div>
+      <h2>Light <em>transport</em></h2>
+      <p>Light reaching a camera through a narrow doorway or a series of reflections may follow several very different families of paths. Each family can form a separate mode of the sampling distribution. Once a sampler finds one, how long should it explore nearby paths before looking elsewhere?</p>
+      <p>My <a href="about.html#theses">doctoral work</a> focused on balancing rapid local exploration with efficient global discovery in multimodal sampling problems. In Jump Restore, the rate at which a path is replaced by a global sample depends on the current state. Diffusion Restore uses nonreversible Langevin dynamics to move through a mode without a Metropolis acceptance step.</p>
+      <ul class="paper-links"><li><a href="publications.html#diffusion-restore">Diffusion Restore: Interactive Markov Chain Monte Carlo Light Transport</a></li><li><a href="publications.html#rao-blackwellization">Rao-Blackwellized Markov Chain Monte Carlo Light Transport</a></li><li><a href="publications.html#jump-restore">Jump Restore Light Transport</a></li></ul>
+    </div>
+    <figure class="experiment">
+      <div class="choice" role="group" aria-label="Choose a scene"><button type="button" aria-pressed="true" data-scene="{&quot;name&quot;:&quot;Torus&quot;,&quot;baseline&quot;:&quot;torus-pt.jpg&quot;,&quot;result&quot;:&quot;torus.jpg&quot;,&quot;left&quot;:&quot;Path tracing&quot;,&quot;right&quot;:&quot;Diffusion Restore&quot;,&quot;note&quot;:&quot;Torus · 1/30 s per image. Scene by Li et al. (2015).&quot;,&quot;desc&quot;:&quot;A torus seen through a glass cube.&quot;,&quot;source&quot;:&quot;Diffusion Restore · Fig. 5&quot;,&quot;ref&quot;:&quot;https://dl.acm.org/doi/full/10.1145/3829340.3842151#fig5&quot;}">Torus</button><button type="button" aria-pressed="false" data-scene="{&quot;name&quot;:&quot;Glass of Water&quot;,&quot;baseline&quot;:&quot;glass-pt.jpg&quot;,&quot;result&quot;:&quot;glass.jpg&quot;,&quot;left&quot;:&quot;Path tracing&quot;,&quot;right&quot;:&quot;Diffusion Restore&quot;,&quot;note&quot;:&quot;Glass of Water · 1/30 s per image. Scene by Bitterli (2016).&quot;,&quot;desc&quot;:&quot;A stream of water pouring into a drinking glass.&quot;,&quot;source&quot;:&quot;Diffusion Restore · Fig. 6&quot;,&quot;ref&quot;:&quot;https://dl.acm.org/doi/full/10.1145/3829340.3842151#fig6&quot;}">Glass of Water</button><button type="button" aria-pressed="false" data-scene="{&quot;name&quot;:&quot;Veach Ajar&quot;,&quot;baseline&quot;:&quot;veach-pt.jpg&quot;,&quot;result&quot;:&quot;veach.jpg&quot;,&quot;left&quot;:&quot;Path tracing&quot;,&quot;right&quot;:&quot;Diffusion Restore&quot;,&quot;note&quot;:&quot;Veach, Ajar · 1/30 s per image. Scene provided by Bitterli (2016).&quot;,&quot;desc&quot;:&quot;Three teapots lit through a narrow gap in a doorway.&quot;,&quot;source&quot;:&quot;Diffusion Restore · Fig. 4&quot;,&quot;ref&quot;:&quot;https://dl.acm.org/doi/full/10.1145/3829340.3842151#fig4&quot;}">Veach Ajar</button><button type="button" aria-pressed="false" data-scene="{&quot;name&quot;:&quot;Bathroom&quot;,&quot;baseline&quot;:&quot;bathroom-base.jpg&quot;,&quot;result&quot;:&quot;bathroom.jpg&quot;,&quot;left&quot;:&quot;Metropolis&quot;,&quot;right&quot;:&quot;Metropolis Restore&quot;,&quot;note&quot;:&quot;Contemporary Bathroom · 120 s per image. Scene by Bitterli (2016).&quot;,&quot;desc&quot;:&quot;A sunlit bathroom with a mirror and a wooden vanity.&quot;,&quot;source&quot;:&quot;Jump Restore · Fig. 8&quot;,&quot;ref&quot;:&quot;https://arxiv.org/pdf/2409.07148v6#page=13&quot;}">Bathroom</button><button type="button" aria-pressed="false" data-scene="{&quot;name&quot;:&quot;Pool&quot;,&quot;baseline&quot;:&quot;pool-base.jpg&quot;,&quot;result&quot;:&quot;pool.jpg&quot;,&quot;left&quot;:&quot;MALA Restore&quot;,&quot;right&quot;:&quot;RB MALA Restore&quot;,&quot;note&quot;:&quot;Swimming Pool · 20 s per image. Ordinary and vanilla Rao–Blackwellized MALA Restore. Scene by Rioux-Lavoie et al. (2020).&quot;,&quot;desc&quot;:&quot;Caustics on the bottom of a swimming pool.&quot;,&quot;source&quot;:&quot;Rao-Blackwellized MCMC · Fig. 3&quot;,&quot;ref&quot;:&quot;https://arxiv.org/pdf/2605.09117v1#page=14&quot;}">Pool</button></div>
+      <div class="compare">
+        <img class="result" alt="Diffusion Restore. A torus seen through a glass cube." src="assets/torus.jpg">
+        <img class="baseline" alt="Path tracing. A torus seen through a glass cube." src="assets/torus-pt.jpg">
+        <span class="before">Path tracing</span><span class="after">Diffusion Restore</span>
+        <span class="divider" aria-hidden="true"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8v8m6-11v14m6-11v8"/></svg></span>
+        <input type="range" min="0" max="100" value="50" aria-label="Compare the two renderings" aria-describedby="hint">
+      </div>
+      <figcaption><div aria-live="polite" aria-atomic="true"><a class="experiment-source" href="https://dl.acm.org/doi/full/10.1145/3829340.3842151#fig5">Diffusion Restore · Fig. 5</a><span class="experiment-name">Torus · 1/30 s per image. Scene by Li et al. (2015).</span></div><span id="hint">Drag the divider to compare the two methods at equal rendering time.</span></figcaption>
+    </figure>
+  </section>
+  <section class="study" id="generative-modeling">
+    <div>
+      <h2>Generative <em>modeling</em></h2>
+      <p>A few brushstrokes can specify the shape of an arch without saying anything about the texture of the stone. I study how generative models can reconstruct such geometric features while filling in the missing detail.</p>
+      <p>In score-based generative modeling, we use geometry-aware anisotropic diffusion processes that smooth more strongly along an edge than across it. This keeps contours visible longer as noise is added. In flow matching, I study how paths informed by anisotropic diffusion can guide the reconstruction of geometric features as the model transforms noise into an image.</p>
+      <ul class="paper-links"><li><a href="publications.html#anisotropic-diffusion">Anisotropic Diffusion Processes for Score-Based Generative Modeling</a></li><li><a href="publications.html#edge-preserving-noise">Edge-Preserving Noise for Diffusion Models</a></li></ul>
+    </div>
+    <figure class="examples">
+      <div class="choice" role="group" aria-label="Choose a stroke painting">
+        <button type="button" aria-pressed="true" data-paint="painting.jpg" data-song="church-song.jpg" data-output="church.jpg" data-position="LSUN Church Outdoor · Left block, row 3">Facade</button><button type="button" aria-pressed="false" data-paint="tower-paint.jpg" data-song="tower-song.jpg" data-output="tower.jpg" data-position="LSUN Church Outdoor · Left block, row 4">Tower</button><button type="button" aria-pressed="false" data-paint="room-paint.jpg" data-song="room-song.jpg" data-output="room.jpg" data-position="LSUN Bedroom · Right block, row 1">Bedroom</button>
+      </div>
+      <div class="paintings">
+        <div><img src="assets/painting.jpg" alt="Facade, stroke painting"><span>Stroke painting</span></div>
+        <div><img src="assets/church-song.jpg" alt="Facade, SDEdit with Song et al."><span>Song et al.</span></div>
+        <div><img src="assets/church.jpg" alt="Facade, SDEdit with anisotropic diffusion"><span>Ours (anisotropic)</span></div>
+      </div>
+      <figcaption><a href="https://arxiv.org/pdf/2605.08976v1#page=14">Anisotropic Diffusion · Preprint, Fig. 7</a><span class="example-position" aria-live="polite">LSUN Church Outdoor · Left block, row 3</span>Both score-based models use the same stroke painting as input to SDEdit.</figcaption>
+    </figure>
+  </section>
+  <section class="study" id="probability">
+    <div>
+      <h2>Markov <em>processes</em></h2>
+      <p>I study the structure of Markovian dynamics and how to compose them. For instance, one process can run until a random lifetime ends, at which point a transfer kernel chooses the starting state of the next process.</p>
+      <p>When is the combined process itself Markov? I work on identifying its infinitesimal generator from the local dynamics, the stopping mechanism and the transfer kernel. This also lets us ask which probability measures the combined dynamics preserve.</p>
+      <ul class="paper-links"><li><a href="publications.html#concatenation">Concatenation of Markov Processes</a></li></ul>
+    </div>
+    <figure class="transfer"><img src="assets/concatenation.png" alt="Two local trajectories in separate state spaces, joined by a dashed transfer path."><figcaption>In this illustration, each local trajectory starts at a green point and stops at a red one. The dashed curve marks a transfer between state spaces.</figcaption></figure>
+  </section>
+  </main>
+  <footer class="wrap"><span>© 2026 Sascha Holl</span><span class="footer-emails"><a href="mailto:sholl@nvidia.com">sholl@nvidia.com</a><a href="mailto:sascha.holl@gmail.com">sascha.holl@gmail.com</a></span></footer>
+</body>
+</html>

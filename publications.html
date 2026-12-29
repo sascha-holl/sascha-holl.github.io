@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publications · Sascha Holl</title>
+  <meta name="description" content="Papers, preprints, source code and BibTeX entries by Sascha Holl and collaborators.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <script>try{const t=localStorage.getItem('sh-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch{}</script>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="wrap mast">
+    <a class="brand" href="index.html">Sascha <em>Holl</em><span>Postdoctoral Researcher <b>·</b> NVIDIA</span></a>
+    <nav aria-label="Primary"><a href="index.html">Home</a>
+      <a href="publications.html" aria-current="page">Publications</a>
+      <a href="research.html">Research</a>
+      <a href="about.html">About</a></nav>
+    <button class="theme" type="button" aria-label="Toggle color theme"><span class="moon"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.3A9 9 0 0 1 9.7 3.5a8.8 8.8 0 1 0 10.8 10.8Z"/></svg></span><span class="sun"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></span></button>
+  </div></header>
+  <main class="wrap" id="main">
+    <div class="pagetop"><h1>Publications</h1><a class="bib" href="sascha-holl.bib" download>Download BibTeX</a></div>
+  <div class="filter" role="group" aria-label="Filter by research area"><button type="button" data-filter="All" aria-pressed="true">All</button>
+<button type="button" data-filter="Rendering" aria-pressed="false">Rendering</button>
+<button type="button" data-filter="Generative modeling" aria-pressed="false">Generative modeling</button>
+<button type="button" data-filter="Probability" aria-pressed="false">Probability</button></div>
+  <span class="sr" id="results" role="status"></span>
+  <div class="records"><article class="record" id="anisotropic-diffusion" data-area="Generative modeling">
+    <figure class="record-image"><span class="teaser pair" role="img" aria-label="A painted outline of a church facade and the image generated from it."><img src="assets/painting.jpg" alt=""><img src="assets/church.jpg" alt=""></span><figcaption><a href="https://arxiv.org/pdf/2605.08976v1#page=14">Preprint, Fig. 7</a></figcaption></figure>
+    <div class="record-text">
+      <div class="venue">Eurographics 2027 · Forthcoming <span>· Computer Graphics Forum</span></div>
+      <h2><a href="https://arxiv.org/abs/2605.08976">Anisotropic Diffusion Processes for Score-Based Generative Modeling</a></h2>
+      <p class="authors"><strong>Sascha Holl</strong>, Jente Vandersanden, Gurprit Singh, Hans-Peter Seidel</p>
+      <p>We adapt diffusion to local image geometry. Smoothing along edges more than across them preserves the contours that guide reconstruction in score-based generative models.</p>
+      <p class="version">On arXiv as <cite>Score-Based Generative Modeling through Anisotropic Stochastic Partial Differential Equations</cite>.</p>
+      <div class="resources">
+        <a href="https://arxiv.org/pdf/2605.08976">Preprint PDF</a>
+<a href="https://arxiv.org/abs/2605.08976">arXiv</a>
+        <details class="cite"><summary>BibTeX</summary><div class="citation">
+          <button type="button" class="copy" aria-label="Copy citation for Anisotropic Diffusion Processes for Score-Based Generative Modeling"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M5 16H4a1 1 0 0 1-1-1V5a2 2 0 0 1 2-2h10a1 1 0 0 1 1 1v1"/></svg><span aria-live="polite">Copy</span></button>
+          <pre tabindex="0">@article{holl2027anisotropic,
+  author = {Sascha Holl and Jente Vandersanden and Gurprit Singh and Hans-Peter Seidel},
+  title = {{Anisotropic Diffusion Processes for Score-Based Generative Modeling}},
+  year = {2027},
+  journal = {Computer Graphics Forum},
+  note = {Forthcoming at Eurographics 2027},
+  eprint = {2605.08976},
+  archivePrefix = {arXiv}
+}</pre>
+        </div></details>
+      </div>
+    </div>
+  </article>
+<article class="record" id="diffusion-restore" data-area="Rendering">
+    <figure class="record-image"><span class="teaser diffusion-restore"><img src="assets/torus.jpg" alt="A gold torus refracted through a transparent cube."></span><figcaption><a href="https://dl.acm.org/doi/full/10.1145/3829340.3842151#fig5">Fig. 5</a></figcaption></figure>
+    <div class="record-text">
+      <div class="venue">SIGGRAPH Asia 2026</div>
+      <h2><a href="https://dl.acm.org/doi/full/10.1145/3829340.3842151">Diffusion Restore: Interactive Markov Chain Monte Carlo Light Transport</a></h2>
+      <p class="authors"><strong>Sascha Holl</strong>, Gurprit Singh, Hans-Peter Seidel</p>
+      <p>We use nonreversible Langevin dynamics to explore light paths without a Metropolis acceptance step. The GPU implementation targets interactive frame rates.</p>
+      <p class="version">On arXiv as <cite>Diffusion Restore: Real-Time Markov Chain Monte Carlo Light Transport</cite>.</p>
+      <div class="resources">
+        <a href="https://dl.acm.org/doi/full/10.1145/3829340.3842151">ACM Digital Library</a>
+<a href="https://arxiv.org/pdf/2605.08916">Preprint PDF</a>
+<a href="https://arxiv.org/abs/2605.08916">arXiv</a>
+        <details class="cite"><summary>BibTeX</summary><div class="citation">
+          <button type="button" class="copy" aria-label="Copy citation for Diffusion Restore: Interactive Markov Chain Monte Carlo Light Transport"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M5 16H4a1 1 0 0 1-1-1V5a2 2 0 0 1 2-2h10a1 1 0 0 1 1 1v1"/></svg><span aria-live="polite">Copy</span></button>
+          <pre tabindex="0">@inproceedings{holl2026diffusion,
+  author = {Sascha Holl and Gurprit Singh and Hans-Peter Seidel},
+  title = {{Diffusion Restore: Interactive Markov Chain Monte Carlo Light Transport}},
+  year = {2026},
+  booktitle = {SIGGRAPH Asia 2026 Conference Papers},
+  publisher = {Association for Computing Machinery},
+  url = {https://dl.acm.org/doi/full/10.1145/3829340.3842151},
+  doi = {10.1145/3829340.3842151}
+}</pre>
+        </div></details>
+      </div>
+    </div>
+  </article>
+<article class="record" id="rao-blackwellization" data-area="Rendering">
+    <figure class="record-image"><span class="teaser rao-blackwellization"><img src="assets/pool.jpg" alt="Light focused by the ripples of an indoor swimming pool."></span><figcaption><a href="https://arxiv.org/pdf/2605.09117v1#page=14">Fig. 3</a></figcaption></figure>
+    <div class="record-text">
+      <div class="venue">SIGGRAPH 2026</div>
+      <h2><a href="https://dl.acm.org/doi/10.1145/3799902.3811041">Rao-Blackwellized Markov Chain Monte Carlo Light Transport</a></h2>
+      <p class="authors"><strong>Sascha Holl</strong>, Gurprit Singh, Hans-Peter Seidel</p>
+      <p>A light path can contribute to an image for a random length of time. Replacing that time by a conditional expectation reduces variance in Metropolis and Jump Restore estimators.</p>
+      
+      <div class="resources">
+        <a href="https://dl.acm.org/doi/10.1145/3799902.3811041">ACM Digital Library</a>
+<a href="https://arxiv.org/pdf/2605.09117">Preprint PDF</a>
+<a href="https://arxiv.org/abs/2605.09117">arXiv</a>
+        <details class="cite"><summary>BibTeX</summary><div class="citation">
+          <button type="button" class="copy" aria-label="Copy citation for Rao-Blackwellized Markov Chain Monte Carlo Light Transport"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M5 16H4a1 1 0 0 1-1-1V5a2 2 0 0 1 2-2h10a1 1 0 0 1 1 1v1"/></svg><span aria-live="polite">Copy</span></button>
+          <pre tabindex="0">@inproceedings{holl2026rao,
+  author = {Sascha Holl and Gurprit Singh and Hans-Peter Seidel},
+  title = {{Rao-Blackwellized Markov Chain Monte Carlo Light Transport}},
+  year = {2026},
+  booktitle = {SIGGRAPH Conference Papers 2026},
+  publisher = {Association for Computing Machinery},
+  articleno = {90},
+  numpages = {10},
+  url = {https://dl.acm.org/doi/10.1145/3799902.3811041},
+  doi = {10.1145/3799902.3811041}
+}</pre>
+        </div></details>
+      </div>
+    </div>
+  </article>
+<article class="record" id="edge-preserving-noise" data-area="Generative modeling">
+    <figure class="record-image"><span class="teaser pair" role="img" aria-label="A painted orange and white cat alongside the result of edge-preserving diffusion."><img src="assets/cat-paint.png" alt=""><img src="assets/cat.png" alt=""></span><figcaption><a href="https://arxiv.org/pdf/2410.01540v4#page=6">Fig. 4</a></figcaption></figure>
+    <div class="record-text">
+      <div class="venue">Eurographics 2026 <span>· Computer Graphics Forum</span></div>
+      <h2><a href="https://doi.org/10.1111/cgf.70383">Edge-Preserving Noise for Diffusion Models</a></h2>
+      <p class="authors">Jente Vandersanden, <strong>Sascha Holl</strong>, Xingchang Huang, Gurprit Singh</p>
+      <p>We adapt noise to the edges of an image. This lets a diffusion model follow the shapes in a rough painting while generating details such as fur and whiskers.</p>
+      
+      <div class="resources">
+        <a href="https://arxiv.org/pdf/2410.01540">Preprint PDF</a>
+<a href="https://arxiv.org/abs/2410.01540">arXiv</a>
+<a href="https://doi.org/10.1111/cgf.70383">DOI</a>
+<a href="https://edge-preserving-diffusion.mpi-inf.mpg.de/">Project</a>
+<a href="https://github.com/Jentuuh/edge-preserving-diffusion">Code</a>
+        <details class="cite"><summary>BibTeX</summary><div class="citation">
+          <button type="button" class="copy" aria-label="Copy citation for Edge-Preserving Noise for Diffusion Models"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M5 16H4a1 1 0 0 1-1-1V5a2 2 0 0 1 2-2h10a1 1 0 0 1 1 1v1"/></svg><span aria-live="polite">Copy</span></button>
+          <pre tabindex="0">@article{vandersanden2026edge,
+  author = {Jente Vandersanden and Sascha Holl and Xingchang Huang and Gurprit Singh},
+  title = {{Edge-Preserving Noise for Diffusion Models}},
+  year = {2026},
+  journal = {Computer Graphics Forum},
+  pages = {e70383},
+  doi = {10.1111/cgf.70383}
+}</pre>
+        </div></details>
+      </div>
+    </div>
+  </article>
+<article class="record" id="jump-restore" data-area="Rendering">
+    <figure class="record-image"><span class="teaser jump-restore"><img src="assets/bathroom.jpg" alt="The Contemporary Bathroom scene rendered with Metropolis Restore."></span><figcaption><a href="https://arxiv.org/pdf/2409.07148v6#page=13">Fig. 8</a></figcaption></figure>
+    <div class="record-text">
+      <div class="venue">SIGGRAPH Asia 2025 <span>· ACM Transactions on Graphics</span></div>
+      <h2><a href="https://dl.acm.org/doi/10.1145/3763286">Jump Restore Light Transport</a></h2>
+      <p class="authors"><strong>Sascha Holl</strong>, Gurprit Singh, Hans-Peter Seidel</p>
+      <p>Jump Restore alternates local exploration with global restarts. A sampler can spend time near a useful light path and still discover other ways for light to reach the camera.</p>
+      
+      <div class="resources">
+        <a href="https://dl.acm.org/doi/10.1145/3763286">ACM Digital Library</a>
+<a href="https://arxiv.org/pdf/2409.07148">Preprint PDF</a>
+<a href="https://arxiv.org/abs/2409.07148">arXiv</a>
+<a href="https://restore-light-transport.mpi-inf.mpg.de/">Project</a>
+<a href="https://github.com/sascha-holl/jump-restore-light-transport">Code</a>
+        <details class="cite"><summary>BibTeX</summary><div class="citation">
+          <button type="button" class="copy" aria-label="Copy citation for Jump Restore Light Transport"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M5 16H4a1 1 0 0 1-1-1V5a2 2 0 0 1 2-2h10a1 1 0 0 1 1 1v1"/></svg><span aria-live="polite">Copy</span></button>
+          <pre tabindex="0">@article{holl2025jump,
+  author = {Sascha Holl and Gurprit Singh and Hans-Peter Seidel},
+  title = {{Jump Restore Light Transport}},
+  year = {2025},
+  journal = {ACM Transactions on Graphics},
+  volume = {44},
+  number = {6},
+  articleno = {251},
+  numpages = {13},
+  url = {https://dl.acm.org/doi/10.1145/3763286},
+  doi = {10.1145/3763286}
+}</pre>
+        </div></details>
+      </div>
+    </div>
+  </article>
+<article class="record" id="concatenation" data-area="Probability">
+    <figure class="record-image"><span class="teaser concatenation"><img src="assets/concatenation.png" alt="Two trajectories on different state spaces connected by a transfer."></span><figcaption>Illustration of a transfer between processes</figcaption></figure>
+    <div class="record-text">
+      <div class="venue">arXiv preprint · 2024</div>
+      <h2><a href="https://arxiv.org/abs/2410.17384">Concatenation of Markov Processes</a></h2>
+      <p class="authors"><strong>Sascha Holl</strong></p>
+      <p>I study how to join Markov processes at random times. I give conditions under which the resulting process remains Markov and preserves a target distribution, and identify its generator.</p>
+      
+      <div class="resources">
+        <a href="https://arxiv.org/pdf/2410.17384">Paper (PDF)</a>
+<a href="https://arxiv.org/abs/2410.17384">arXiv</a>
+        <details class="cite"><summary>BibTeX</summary><div class="citation">
+          <button type="button" class="copy" aria-label="Copy citation for Concatenation of Markov Processes"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M5 16H4a1 1 0 0 1-1-1V5a2 2 0 0 1 2-2h10a1 1 0 0 1 1 1v1"/></svg><span aria-live="polite">Copy</span></button>
+          <pre tabindex="0">@misc{holl2024concatenation,
+  author = {Sascha Holl},
+  title = {{Concatenation of Markov Processes}},
+  year = {2024},
+  primaryClass = {math.PR},
+  eprint = {2410.17384},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2410.17384}
+}</pre>
+        </div></details>
+      </div>
+    </div>
+  </article></div>
+  <p class="related"><a href="about.html#theses">Doctoral, master’s and bachelor’s theses</a></p>
+  </main>
+  <footer class="wrap"><span>© 2026 Sascha Holl</span><span class="footer-emails"><a href="mailto:sholl@nvidia.com">sholl@nvidia.com</a><a href="mailto:sascha.holl@gmail.com">sascha.holl@gmail.com</a></span></footer>
+</body>
+</html>

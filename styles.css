@@ -1,0 +1,298 @@
+/* Edit these variables to change the palette throughout the site. */
+:root {
+  --bg: #fbfcfb;
+  --ink: #132d36;
+  --text: #334852;
+  --quiet: #536871;
+  --teal: #00776f;
+  --accent: #00685f;
+  --rule: #d6e1de;
+  --wash: #eef5f3;
+  --paper: white;
+  --focus: #008477;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0c2027;
+  --ink: #f0f7f5;
+  --text: #d2e0e1;
+  --quiet: #aac1c6;
+  --teal: #6edad0;
+  --accent: #8fe6da;
+  --rule: #29444c;
+  --wash: #16343a;
+  --paper: #143036;
+  --focus: #85eed2;
+  color-scheme: dark;
+}
+*, *::before, *::after { box-sizing: border-box }
+body,h1,h2,h3,p,figure,pre { margin: 0 }
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--text);
+  font: 1.0625rem/1.6 var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+main { flex: 1 }
+img { max-width: 100%; display: block }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: .21em; text-decoration-color: color-mix(in srgb, currentColor 43%, transparent) }
+a:hover { text-decoration-color: currentColor }
+button { font: inherit; color: inherit; cursor: pointer; border: 0; padding: 0; background: transparent }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 5px }
+::selection { color: #0d3032; background: #b6eee0 }
+[hidden] { display: none !important }
+.skip,.sr { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden }
+.skip:focus { top: 1rem; left: 1rem; background:var(--paper); padding: .5rem; clip-path:none; width:auto; height:auto; z-index:5 }
+.wrap { width: min(1120px, 88%); margin-inline: auto }
+h1,h2,h3,.brand { color: var(--ink); font-family: var(--serif); font-weight: 400; line-height: 1.13 }
+h1 { font-size: clamp(2.5rem,4.6vw,3.8rem); letter-spacing: -.042em; line-height: 1.075 }
+h2 { font-size: clamp(1.95rem,2.7vw,2.28rem); letter-spacing: -.034em }
+h3 { font-size: 1.36rem; letter-spacing: -.021em; line-height: 1.23 }
+em { color: var(--teal) }
+strong { color: var(--ink); font-weight: 600 }
+header { border-bottom: 1px solid var(--rule) }
+.mast { display: flex; align-items: center; padding: 1.55rem 0 1.3rem; gap: 2.2rem }
+.brand { font-size: 1.83rem; letter-spacing: -.038em; font-weight: 600; text-decoration: none; margin-right: auto }
+.brand em { font-weight: 400 }
+.brand span { display: block; font: 400 .9rem/1.4 var(--sans); letter-spacing: .003em; margin-top: .33rem; color: var(--quiet) }
+.brand b { margin-inline: .12em; font-weight: 600; color: var(--teal) }
+nav, .channels { display: flex; align-items: center; gap: 2.1rem }
+nav a,.channels a,.all,.bib,.resources a,.copy { font-size: .99rem; font-weight: 500; text-decoration: none; color: var(--text) }
+nav a { position: relative; padding-block: .48rem }
+nav a[aria-current],nav a:hover, .channels a:hover,.all:hover,.bib:hover,.feature a:hover h3,.resources a:hover, .copy:hover,.cite summary:hover { color: var(--teal) }
+nav a[aria-current]::after { content: ""; height: 2px; position: absolute; left: 0; bottom: .1rem; right: 0; background: var(--teal) }
+.theme { width: 2.48rem; height: 2.48rem; border: 1px solid var(--rule); border-radius: 50%; display: grid; place-items: center; color:var(--ink) }
+.theme:hover { background:var(--wash); color:var(--teal) }
+.theme svg { display: block }
+.sun,[data-theme="dark"] .moon { display: none }
+[data-theme="dark"] .sun { display: block }
+.hero {
+  display: grid; align-items: center;
+  grid-template-columns: minmax(0,1.43fr) minmax(0,1fr);
+  column-gap: 3%; padding: 3.65rem 0 4.2rem;
+}
+.portrait { position: relative; grid-column: 2; grid-row: 1; display: grid; place-items: center; width: 100%; justify-self: center }
+.contours { width:100%; height:auto; display:block; pointer-events: none }
+.headshot { position:absolute; width:58%; height:auto; aspect-ratio:4/5; object-fit:cover; object-position:50% 35%; border-radius:50%; border:1px solid #00635718 }
+[data-theme=dark] .contours { filter: brightness(1.85) saturate(.72) }
+.intro { grid-column: 1; grid-row: 1 }
+.intro h1 { font-size:clamp(2.4rem,4.2vw,3.37rem); text-wrap:balance }
+.intro p { margin: 1.15rem 0; max-width: 39rem; font-size: clamp(1.0625rem,1.31vw,1.125rem); line-height: 1.55 }
+.intro p a { font-weight: 500 }
+.channels { gap: .75rem 1.4rem; flex-wrap: wrap }
+.channels.emails { margin-bottom:.38rem }
+.channels a,.all,.copy { display: inline-flex; gap: .44rem; align-items: center }
+.channels a { font-size: .95rem; color:var(--ink); padding-block:.25rem }
+.channels svg { color:var(--teal); width:1.16rem; height:1.16rem }
+.channels a:hover, .resources a:hover,.bib:hover,.all:hover { text-decoration: underline }
+.section-title,.pagetop { display: flex; gap: 1rem; align-items: baseline; justify-content: space-between }
+.section-title { padding-bottom: 1.1rem; border-bottom: 1px solid var(--rule) }
+.all,.bib { font-size:.94rem; font-weight:600; color:var(--accent); white-space:nowrap }
+.all { gap:0 }
+.all span { margin-left:.25em }
+.all svg { width:1.06rem; height:1.06rem; margin-right:.45rem }
+.featured { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.75rem; margin-top: 1.8rem }
+.feature a,h2 a { color:inherit; text-decoration:none; display:block }
+.feature a:focus-visible h3,.record h2 a:hover { color:var(--teal) }
+.teaser { width:100%; display:flex; background:var(--wash); aspect-ratio:1.72; overflow:hidden; border-radius:6px; position:relative }
+.teaser img { width:100%; height:100%; object-fit:cover; min-width:0 }
+.teaser.pair { gap:2px; background:var(--bg); aspect-ratio:2/1 }
+.teaser.pair img { flex:1; width:49%; object-fit:contain }
+.record-image figcaption { margin-top:.45rem; font-size:.86rem }
+.feature .teaser.pair { aspect-ratio:1.72 }
+.feature .pair img { object-fit:cover }
+/* The middle row in the original SDEdit comparison contains the painting and the generated cat. */
+.teaser.concatenation { background:#fff; padding:6% }
+.teaser.concatenation img { object-fit:contain }
+.venue { display:block; font: 600 .8375rem/1.45 var(--mono); color:var(--accent); letter-spacing:.055em; text-transform: uppercase }
+.feature .venue { margin: 1.1rem 0 .45rem }
+.authors { font-size:.9375rem; color:var(--quiet); margin-top:.55rem; line-height:1.5 }
+footer { margin-top: 5.3rem; padding:1.65rem 0 2.3rem; border-top: 1px solid var(--rule); display: flex; justify-content: space-between; gap: .5rem; flex-wrap:wrap; color:var(--quiet); font-size:.9rem }
+.footer-emails { display:flex; flex-wrap:wrap; gap:.3rem 1.25rem }
+footer a { color: inherit; text-decoration: none }
+footer a:hover { color:var(--teal) }
+
+/* Publication archive */
+.pagetop { margin:3.85rem 0 2.3rem; flex-wrap:wrap }
+.pagetop h1 { font-size:clamp(2.6rem,4.4vw,3.55rem) }
+.filter,.choice { display:flex; flex-wrap:wrap; gap:.3rem 1.75rem }
+.filter button,.choice button { color:var(--quiet); font-size:1rem; font-weight:500; text-align:left; padding:.46rem 0; border-bottom:2px solid transparent }
+.filter button:hover,.filter [aria-pressed=true],.choice button:hover,.choice [aria-pressed=true] { color:var(--teal) }
+.filter [aria-pressed=true],.choice [aria-pressed=true] { border-color:currentColor }
+.record { display:grid; grid-template-columns: minmax(0,30%) minmax(0,1fr); align-items:start; gap:4.5%; padding:2.55rem 0; border-top:1px solid var(--rule); scroll-margin-top:1.5rem }
+.record h2 { font-size: clamp(1.5rem,2.3vw,1.83rem); line-height:1.2; margin:.48rem 0 0; letter-spacing:-.026em }
+.record .venue span { color:var(--quiet); text-transform:none; letter-spacing:normal; font-weight:400 }
+.record p:not(.authors) { font-size:1rem; line-height:1.55; margin-top:.8rem }
+.record .version { color:var(--quiet); font-size:.92rem!important }
+.resources { display:flex; flex-wrap:wrap; align-items:baseline; gap:.45rem 1.2rem; margin-top:.85rem; position:relative }
+.resources a,.cite summary,.copy { font-size:.94rem; color:var(--accent); font-weight:600 }
+.cite { display:contents }
+.cite::details-content { min-width:0; flex-basis:100% }
+.cite:not([open]) .citation { display:none }
+.cite summary { cursor:pointer; display:flex; align-items:center; gap:.38rem }
+summary::-webkit-details-marker { display:none }
+.cite summary::after { content:""; display:inline-block; width:.4rem; height:.4rem; border:solid currentColor; border-width:0 1.6px 1.6px 0; transform:translateY(-.1rem) rotate(45deg) }
+.cite[open] summary::after { transform:translateY(.12rem) rotate(225deg) }
+.citation { background:var(--wash); padding:1rem; flex-basis:100%; max-width:100%; min-width:0; margin-top:.5rem; border-radius:5px }
+.copy { float:right; margin:0 0 .45rem .45rem; font-size:.86rem }
+.copy svg { width:1rem }
+.citation pre { clear:both; font: .9rem/1.65 var(--mono); white-space:pre-wrap; overflow-wrap:anywhere; color:var(--ink) }
+.related { border-top:1px solid var(--rule); padding-top:2rem }
+
+/* Research comparisons */
+.study,.about-body { display:grid; grid-template-columns:minmax(0, .92fr) minmax(0, 1.15fr); gap:6%; align-items:start; border-top:1px solid var(--rule); padding:3.1rem 0 }
+.study p,.about-body p { margin:1.15rem 0 }
+.paper-links { margin:1.45rem 0 0; padding:0; list-style:none; font-size:1rem; line-height:1.5 }
+.paper-links li + li { margin-top:.68rem }
+.choice { gap:.15rem 1.3rem; padding-bottom:.9rem }
+.choice button { font-size:.92rem }
+figcaption { font-size:.91rem; line-height:1.55; color:var(--quiet); margin-top:.82rem }
+.experiment-name, .example-position, #hint { display:block }
+.study figcaption a { font-weight:600; display:inline-block; margin-bottom:.2rem }
+#hint { margin-top:.35rem }
+.compare { --cut:50%; position:relative; isolation:isolate; border-radius:5px; background:var(--wash); overflow:hidden; aspect-ratio:16/9; width:100% }
+.compare img,.compare input { position:absolute; inset:0; width:100%; height:100%; margin:0 }
+.compare input { opacity:0; cursor:ew-resize; touch-action:pan-y; appearance:none }
+.compare input::-webkit-slider-thumb { width:1px; appearance:none }
+.compare input::-moz-range-thumb { width:1px; border:none }
+.compare:focus-within { outline:2px solid var(--focus); outline-offset:4px }
+.compare .baseline { clip-path:inset(0 calc(100% - var(--cut)) 0 0) }
+.divider { position:absolute; top:0; bottom:0; width:2px; left:var(--cut); transform:translateX(-1px); background:white; box-shadow:0 0 4px #12222c40 }
+.divider svg { background:white; color:#005c56; border-radius:50%; width:2.4rem; height:2.4rem; position:absolute; top:50%; left:50%; transform:translate(-50%, -50%); padding:.48rem; box-shadow:0 2px 6px #0003 }
+.before,.after { position:absolute; max-width:calc(50% - 1.4rem); text-align:center; line-height:1.32; top:.75rem; background:#0b222dea; color:#fff; border-radius:3px; padding:.22rem .58rem; font-size:.86rem }
+.before { left:.75rem }
+.after { right:.75rem }
+.paintings { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap: .5rem; color:var(--quiet); font-size:.9rem; text-align:center }
+.paintings img { width:100%; aspect-ratio:1; border-radius:4px; margin-bottom:.45rem }
+.transfer { align-self:center }
+.transfer img { padding:4%; background:white; border-radius:5px }
+
+/* Profile */
+.about-body { grid-template-columns: minmax(0,2fr) minmax(12rem,.84fr); gap:9%; font-size:1.125rem }
+.about-body p:first-child { margin-top:0 }
+aside { padding-left:2.4rem; border-left:1px solid var(--rule); font-size:1rem }
+aside img { width:10.4rem; height:auto; border-radius:8px; margin-bottom:1.5rem }
+aside h2 { font-size:1.7rem; margin-bottom:.8rem }
+aside a { display:block; margin-top:.45rem; overflow-wrap:anywhere }
+#theses { scroll-margin-top:2rem }
+#theses article { display:grid; grid-template-columns:26% minmax(0,1fr); gap:4%; padding:2rem 0; border-bottom:1px solid var(--rule) }
+#theses article:last-child { border-bottom:none }
+#theses .venue { margin-top:.3rem }
+#theses h3 { font-size:1.53rem; max-width:42rem }
+#theses p, #theses article a { font-size:1rem }
+#theses p { margin-top:.55rem; margin-bottom:.3rem }
+
+@media (max-width: 1050px) {
+  .wrap { width:90% }
+  .hero { padding-block: 3.2rem 3.8rem; grid-template-columns:1.45fr 1fr; gap:2% }
+  .channels { gap:.5rem 1rem }
+  .mast,nav { gap:1.55rem }
+  .featured { gap:1.3rem }
+  .study { gap:4% }
+}
+@media (min-width:731px) and (max-width:970px) {
+  .channels { gap:.45rem 1.15rem }
+  .channels a { font-size:.925rem }
+}
+@media (max-width: 890px) {
+  html { -webkit-text-size-adjust:100% }
+  .brand { font-size:1.68rem }
+  .brand span { font-size:.82rem }
+  .mast, nav { gap:1.22rem }
+  .mast { padding:1.25rem 0 }
+  nav a { font-size:.94rem }
+  .intro p { font-size:1.04rem; margin-block:1.1rem }
+  .intro h1 { font-size:clamp(2rem,4.87vw,2.7rem) }
+  .channels a { font-size:.9rem; gap:.3rem }
+  .channels svg { width:1rem }
+  .channels { gap:.5rem .85rem }
+  .featured { gap:1rem }
+  h3 { font-size:1.18rem }
+  .feature .venue { font-size:.79rem; margin-top:.9rem }
+  .study { display:block; padding:2.45rem 0 }
+  .study figure { max-width:37rem; margin:1.75rem auto .5rem }
+  .choice { column-gap:1rem }
+  .about-body { gap:5%; font-size:1.0625rem }
+  aside { padding-left:1.4rem }
+}
+@media (max-width: 730px) {
+  .wrap { width:min(90%,36rem) }
+  .mast { display:grid; grid-template-columns:1fr auto; gap:.85rem; padding:1.1rem 0 .58rem }
+  .brand span { font-size:.86rem; margin-top:.2rem }
+  .theme { grid-column:2; grid-row:1 }
+  nav { grid-row:2; grid-column:1/-1; gap:.7rem; justify-content:space-between }
+  nav a { font-size:.96rem }
+  .hero { display:flex; flex-direction:column; gap:1.5rem; padding:1.85rem 0 3rem }
+  .intro h1 { font-size: clamp(2.05rem,8.35vw,3rem); line-height:1.09; letter-spacing:-.04em }
+  .portrait { width:min(67%, 15.5rem) }
+  .intro p { font-size:1.0625rem; line-height:1.54; margin:1.1rem 0 1.25rem }
+  .channels { gap:.5rem 1rem }
+  .channels a { font-size:.94rem; gap:.38rem }
+  .channels svg { width:1.1rem; height:1.1rem }
+  h2 { font-size:clamp(1.52rem,6.1vw,1.93rem) }
+  .section-title { align-items:center; gap:.6rem; padding-bottom:.86rem }
+  .all { font-size:.88rem }
+  .all span,.all svg { display:none }
+  .featured { grid-template-columns:1fr; gap:2.3rem; margin-top:1.4rem }
+  .feature h3 { font-size:1.43rem }
+  .feature .venue { font-size:.84rem }
+  .pagetop { margin-block:2.45rem 1.65rem; gap:.7rem }
+  .pagetop h1 { font-size:2.35rem }
+  .filter { gap:.2rem 1.1rem; margin-bottom: .65rem }
+  .filter button { font-size:.94rem }
+  .record { grid-template-columns: 1fr; gap:1.35rem; padding:2rem 0 }
+  .record h2 { font-size:1.63rem }
+  .record .venue span { display:block }
+  .resources { column-gap:1.15rem }
+  .paintings { font-size:.82rem }
+  .before,.after { font-size:clamp(.65rem,3.2vw,.79rem); padding:.16rem .35rem; top:.45rem }
+  .before { left:.45rem }
+  .after { right:.45rem }
+  .about-body { display:block; padding-block:2rem }
+  aside { padding:1.5rem 0 1rem; border:0 }
+  aside img { float:right; width:5.7rem; height:auto; margin-left:.5rem }
+  aside { display:flow-root }
+  #theses article { display:block; padding-block:1.55rem }
+  #theses .venue { margin:0 0 .65rem }
+  #theses h3 { font-size:1.29rem }
+  footer { margin-top:3rem; padding-block:1.4rem; font-size:.85rem }
+}
+@media(max-width:540px) {
+  .channels { display:grid; grid-template-columns: auto auto; justify-content:start; gap:.48rem 1.2rem }
+  .channels a { width:fit-content }
+}
+@media(max-width:415px) {
+  nav a { font-size:.905rem }
+  .intro h1 { font-size:8.7vw }
+  .channels { column-gap: .95rem }
+  .section-title h2 { font-size:1.45rem }
+  .all { font-size:.85rem }
+  .filter { gap:.3rem .85rem }
+}
+@media(max-width:360px) {
+  nav a { font-size:.84rem }
+  .section-title { flex-wrap:wrap }
+  .brand span { font-size:.79rem }
+  .channels { gap:.42rem .65rem }
+  .channels a { font-size:.89rem; gap:.28rem }
+}
+@media(prefers-reduced-motion:no-preference) {
+  .feature h3,nav a,.channels a { transition:color .18s }
+  .teaser:not(.pair) img { transition:transform .35s ease }
+  .feature a:hover .teaser:not(.pair) img { transform:scale(1.03) }
+}
+@media print {
+  :root,:root[data-theme=dark] { --bg:white; --ink:black; --text:#222; --quiet:#333; --rule:#999; --accent:#00534b; --teal:#00534b; color-scheme:light }
+  .theme, nav, .filter, .copy, .bib, .choice, .cite, #hint { display:none }
+  .wrap { width:100% }
+  .record,.study figure,.feature,#theses article { break-inside:avoid }
+  .record { padding:1rem 0 }
+  .pagetop { margin:1.5rem 0 }
+}
+
